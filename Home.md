@@ -13,7 +13,7 @@
 ### Перенести файлы репозитория к себе на машину 
 Для этого есть два способа:
 * сделать форк репозитория на сайте, а затем сделать себе его локальный клон ([туториал по добавлению чужих репозиториев на GitHub](https://docs.github.com/ru/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo#forking-a-repository));
-* скачать и распаковать архив кода, помеченный как [stable-development](https://github.com/yualapshina/registration-system-coursework/tags). 
+* скачать и распаковать архив кода, помеченный как [stable-development](https://github.com/yualapshina/registration-system-coursework/releases/tag/stable-development). 
 
 ### Создать виртуальное окружение проекта
 Приложение работает на Python - если его нет у тебя на машине, то [установи](https://realpython.com/installing-python/), прежде чем перейти к следующему предложению. В терминале переместись в корневую папку приложения - так, чтобы список содержимого выглядел как на домашней странице этого репозитория - и введи команду, создающую виртуальное окружение:
