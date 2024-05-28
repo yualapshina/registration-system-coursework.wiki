@@ -26,7 +26,7 @@
 ### Добавить необходимые библиотеки 
 В этой же папке введи команду `pip install -r requirements.txt`. 
 
-### Создать базу данных
+### Настроить базу данных
 
 ### Настроить электронную почту
 
@@ -35,14 +35,14 @@
 ### Создать переменные окружения
 В корневой папке тебе необходимо создать файл `.env` - команды `touch .env` для Linux, `cd. > .env` для Windows. Открой его в привычном текстовом редакторе и впиши следующее:
 ```
-SECRET_KEY=secretkey
+SECRET_KEY=<secretkey>
 EMAIL_HOST=smtp.gmail.com
-EMAIL_HOST_USER=your_user@gmail.com
-EMAIL_HOST_PASSWORD=emailpassword
-EMAIL_RECEIVER=your_receiver@gmail.com
-DATABASE_NAME=your_db_name
-DATABASE_USER=your_db_user
-DATABASE_PASSWORD=dbpassword
+EMAIL_HOST_USER=<your_user@gmail.com>
+EMAIL_HOST_PASSWORD=<emailpassword>
+EMAIL_RECEIVER=<your_receiver@gmail.com>
+DATABASE_NAME=<your_db_name>
+DATABASE_USER=<your_db_user>
+DATABASE_PASSWORD=<dbpassword>
 ```
 
 ### Развернуть на сервере
